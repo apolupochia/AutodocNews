@@ -1,0 +1,545 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		96BD25042FCF68E300339040 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD24FA2FCF68E300339040 /* AppCoordinator.swift */; };
+		96BD25052FCF68E300339040 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD24FB2FCF68E300339040 /* AppDelegate.swift */; };
+		96BD25062FCF68E300339040 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD24FC2FCF68E300339040 /* SceneDelegate.swift */; };
+		96BD25082FCF68E300339040 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 96BD24FE2FCF68E300339040 /* Assets.xcassets */; };
+		96BD250A2FCF68E300339040 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 96BD25012FCF68E300339040 /* LaunchScreen.storyboard */; };
+		96BD250F2FCF691F00339040 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD250E2FCF691E00339040 /* NetworkService.swift */; };
+		96BD25142FCF694100339040 /* ImageLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD25132FCF694000339040 /* ImageLoader.swift */; };
+		96BD25172FCF695B00339040 /* NewsResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD25162FCF695A00339040 /* NewsResponse.swift */; };
+		96BD25192FCF696000339040 /* NewsItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD25182FCF696000339040 /* NewsItem.swift */; };
+		96BD251E2FCF698800339040 /* NewsFeedViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD251D2FCF698700339040 /* NewsFeedViewController.swift */; };
+		96BD25202FCF698E00339040 /* NewsFeedViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD251F2FCF698D00339040 /* NewsFeedViewModel.swift */; };
+		96BD25222FCF699300339040 /* NewsFeedCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD25212FCF699300339040 /* NewsFeedCell.swift */; };
+		96BD25292FCF69CA00339040 /* LayoutBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD25282FCF69C900339040 /* LayoutBuilder.swift */; };
+		96BD25322FCF6DF700339040 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD25312FCF6DF600339040 /* NetworkError.swift */; };
+		96BD25342FCF6E1C00339040 /* NewsEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD25332FCF6E1B00339040 /* NewsEndpoint.swift */; };
+		96BD253B2FCF833E00339040 /* FullScreenImageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BD253A2FCF833C00339040 /* FullScreenImageViewController.swift */; };
+		E463CCE02FD0660F00CDE238 /* APIEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = E463CCDF2FD0660E00CDE238 /* APIEndpoint.swift */; };
+		E463CCE22FD067A500CDE238 /* AppNavigationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E463CCE12FD067A400CDE238 /* AppNavigationController.swift */; };
+		E463CCE42FD0680000CDE238 /* NewsDetailResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = E463CCE32FD067FE00CDE238 /* NewsDetailResponse.swift */; };
+		E463CCE62FD0681400CDE238 /* NewsFeedSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E463CCE52FD0681300CDE238 /* NewsFeedSection.swift */; };
+		E463CCE82FD068A800CDE238 /* ZoomableScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E463CCE72FD068A700CDE238 /* ZoomableScrollView.swift */; };
+		E463CCEA2FD0692500CDE238 /* String+HTML.swift in Sources */ = {isa = PBXBuildFile; fileRef = E463CCE92FD0692000CDE238 /* String+HTML.swift */; };
+		E463CCEC2FD06ADC00CDE238 /* LoadingFooterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E463CCEB2FD06ADB00CDE238 /* LoadingFooterView.swift */; };
+		E463CCEE2FD06D7F00CDE238 /* AsyncImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E463CCED2FD06D7500CDE238 /* AsyncImageView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		96BD24DF2FCF675A00339040 /* AutodocNews.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AutodocNews.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		96BD24FA2FCF68E300339040 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		96BD24FB2FCF68E300339040 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		96BD24FC2FCF68E300339040 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		96BD24FE2FCF68E300339040 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		96BD24FF2FCF68E300339040 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		96BD25002FCF68E300339040 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		96BD250E2FCF691E00339040 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		96BD25132FCF694000339040 /* ImageLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageLoader.swift; sourceTree = "<group>"; };
+		96BD25162FCF695A00339040 /* NewsResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsResponse.swift; sourceTree = "<group>"; };
+		96BD25182FCF696000339040 /* NewsItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsItem.swift; sourceTree = "<group>"; };
+		96BD251D2FCF698700339040 /* NewsFeedViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedViewController.swift; sourceTree = "<group>"; };
+		96BD251F2FCF698D00339040 /* NewsFeedViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedViewModel.swift; sourceTree = "<group>"; };
+		96BD25212FCF699300339040 /* NewsFeedCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedCell.swift; sourceTree = "<group>"; };
+		96BD25282FCF69C900339040 /* LayoutBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutBuilder.swift; sourceTree = "<group>"; };
+		96BD25312FCF6DF600339040 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		96BD25332FCF6E1B00339040 /* NewsEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsEndpoint.swift; sourceTree = "<group>"; };
+		96BD253A2FCF833C00339040 /* FullScreenImageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullScreenImageViewController.swift; sourceTree = "<group>"; };
+		E463CCDF2FD0660E00CDE238 /* APIEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIEndpoint.swift; sourceTree = "<group>"; };
+		E463CCE12FD067A400CDE238 /* AppNavigationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNavigationController.swift; sourceTree = "<group>"; };
+		E463CCE32FD067FE00CDE238 /* NewsDetailResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsDetailResponse.swift; sourceTree = "<group>"; };
+		E463CCE52FD0681300CDE238 /* NewsFeedSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedSection.swift; sourceTree = "<group>"; };
+		E463CCE72FD068A700CDE238 /* ZoomableScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoomableScrollView.swift; sourceTree = "<group>"; };
+		E463CCE92FD0692000CDE238 /* String+HTML.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+HTML.swift"; sourceTree = "<group>"; };
+		E463CCEB2FD06ADB00CDE238 /* LoadingFooterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingFooterView.swift; sourceTree = "<group>"; };
+		E463CCED2FD06D7500CDE238 /* AsyncImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsyncImageView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		96BD24DC2FCF675A00339040 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		96BD24D62FCF675A00339040 = {
+			isa = PBXGroup;
+			children = (
+				96BD25032FCF68E300339040 /* AutodocNews */,
+				96BD24E02FCF675A00339040 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		96BD24E02FCF675A00339040 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				96BD24DF2FCF675A00339040 /* AutodocNews.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		96BD24FD2FCF68E300339040 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				96BD24FB2FCF68E300339040 /* AppDelegate.swift */,
+				96BD24FC2FCF68E300339040 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		96BD25032FCF68E300339040 /* AutodocNews */ = {
+			isa = PBXGroup;
+			children = (
+				96BD24FD2FCF68E300339040 /* App */,
+				E48EE5492FD188C200EA1EB3 /* Coordinator */,
+				96BD250B2FCF68F500339040 /* Core */,
+				96BD25152FCF694E00339040 /* Models */,
+				96BD251A2FCF696700339040 /* Modules */,
+				96BD25272FCF69B800339040 /* UIComponents */,
+				96BD252A2FCF69D000339040 /* Extensions */,
+				E48EE54A2FD1896100EA1EB3 /* Resources */,
+			);
+			path = AutodocNews;
+			sourceTree = "<group>";
+		};
+		96BD250B2FCF68F500339040 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				96BD250C2FCF690000339040 /* Network */,
+				96BD250D2FCF690900339040 /* ImageService */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		96BD250C2FCF690000339040 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				96BD25312FCF6DF600339040 /* NetworkError.swift */,
+				96BD250E2FCF691E00339040 /* NetworkService.swift */,
+				E463CCDF2FD0660E00CDE238 /* APIEndpoint.swift */,
+				96BD25332FCF6E1B00339040 /* NewsEndpoint.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		96BD250D2FCF690900339040 /* ImageService */ = {
+			isa = PBXGroup;
+			children = (
+				96BD25132FCF694000339040 /* ImageLoader.swift */,
+			);
+			path = ImageService;
+			sourceTree = "<group>";
+		};
+		96BD25152FCF694E00339040 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				96BD25162FCF695A00339040 /* NewsResponse.swift */,
+				96BD25182FCF696000339040 /* NewsItem.swift */,
+				E463CCE32FD067FE00CDE238 /* NewsDetailResponse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		96BD251A2FCF696700339040 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				96BD251C2FCF697B00339040 /* NewsFeed */,
+				E48EE5482FD16BCF00EA1EB3 /* FullScreenImageViewController */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		96BD251C2FCF697B00339040 /* NewsFeed */ = {
+			isa = PBXGroup;
+			children = (
+				E463CCE52FD0681300CDE238 /* NewsFeedSection.swift */,
+				96BD25212FCF699300339040 /* NewsFeedCell.swift */,
+				96BD251F2FCF698D00339040 /* NewsFeedViewModel.swift */,
+				96BD251D2FCF698700339040 /* NewsFeedViewController.swift */,
+			);
+			path = NewsFeed;
+			sourceTree = "<group>";
+		};
+		96BD25272FCF69B800339040 /* UIComponents */ = {
+			isa = PBXGroup;
+			children = (
+				E463CCE12FD067A400CDE238 /* AppNavigationController.swift */,
+				96BD25282FCF69C900339040 /* LayoutBuilder.swift */,
+				E463CCE72FD068A700CDE238 /* ZoomableScrollView.swift */,
+				E463CCEB2FD06ADB00CDE238 /* LoadingFooterView.swift */,
+				E463CCED2FD06D7500CDE238 /* AsyncImageView.swift */,
+			);
+			path = UIComponents;
+			sourceTree = "<group>";
+		};
+		96BD252A2FCF69D000339040 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				E463CCE92FD0692000CDE238 /* String+HTML.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		E48EE5482FD16BCF00EA1EB3 /* FullScreenImageViewController */ = {
+			isa = PBXGroup;
+			children = (
+				96BD253A2FCF833C00339040 /* FullScreenImageViewController.swift */,
+			);
+			path = FullScreenImageViewController;
+			sourceTree = "<group>";
+		};
+		E48EE5492FD188C200EA1EB3 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				96BD24FA2FCF68E300339040 /* AppCoordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		E48EE54A2FD1896100EA1EB3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				96BD24FE2FCF68E300339040 /* Assets.xcassets */,
+				96BD24FF2FCF68E300339040 /* Info.plist */,
+				96BD25012FCF68E300339040 /* LaunchScreen.storyboard */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		96BD24DE2FCF675A00339040 /* AutodocNews */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96BD24F22FCF675B00339040 /* Build configuration list for PBXNativeTarget "AutodocNews" */;
+			buildPhases = (
+				96BD24DB2FCF675A00339040 /* Sources */,
+				96BD24DC2FCF675A00339040 /* Frameworks */,
+				96BD24DD2FCF675A00339040 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AutodocNews;
+			packageProductDependencies = (
+			);
+			productName = AutodocNews;
+			productReference = 96BD24DF2FCF675A00339040 /* AutodocNews.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		96BD24D72FCF675A00339040 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					96BD24DE2FCF675A00339040 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 96BD24DA2FCF675A00339040 /* Build configuration list for PBXProject "AutodocNews" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 96BD24D62FCF675A00339040;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 96BD24E02FCF675A00339040 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				96BD24DE2FCF675A00339040 /* AutodocNews */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		96BD24DD2FCF675A00339040 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96BD25082FCF68E300339040 /* Assets.xcassets in Resources */,
+				96BD250A2FCF68E300339040 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		96BD24DB2FCF675A00339040 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E463CCE62FD0681400CDE238 /* NewsFeedSection.swift in Sources */,
+				96BD25322FCF6DF700339040 /* NetworkError.swift in Sources */,
+				96BD25172FCF695B00339040 /* NewsResponse.swift in Sources */,
+				96BD250F2FCF691F00339040 /* NetworkService.swift in Sources */,
+				96BD25292FCF69CA00339040 /* LayoutBuilder.swift in Sources */,
+				96BD251E2FCF698800339040 /* NewsFeedViewController.swift in Sources */,
+				E463CCE42FD0680000CDE238 /* NewsDetailResponse.swift in Sources */,
+				96BD25202FCF698E00339040 /* NewsFeedViewModel.swift in Sources */,
+				96BD25042FCF68E300339040 /* AppCoordinator.swift in Sources */,
+				96BD25142FCF694100339040 /* ImageLoader.swift in Sources */,
+				96BD25342FCF6E1C00339040 /* NewsEndpoint.swift in Sources */,
+				96BD253B2FCF833E00339040 /* FullScreenImageViewController.swift in Sources */,
+				E463CCEA2FD0692500CDE238 /* String+HTML.swift in Sources */,
+				96BD25052FCF68E300339040 /* AppDelegate.swift in Sources */,
+				96BD25192FCF696000339040 /* NewsItem.swift in Sources */,
+				96BD25062FCF68E300339040 /* SceneDelegate.swift in Sources */,
+				E463CCEE2FD06D7F00CDE238 /* AsyncImageView.swift in Sources */,
+				E463CCEC2FD06ADC00CDE238 /* LoadingFooterView.swift in Sources */,
+				96BD25222FCF699300339040 /* NewsFeedCell.swift in Sources */,
+				E463CCE82FD068A800CDE238 /* ZoomableScrollView.swift in Sources */,
+				E463CCE22FD067A500CDE238 /* AppNavigationController.swift in Sources */,
+				E463CCE02FD0660F00CDE238 /* APIEndpoint.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		96BD25012FCF68E300339040 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				96BD25002FCF68E300339040 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		96BD24F32FCF675B00339040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AutodocNews/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Автодок Новости";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AutodocNews.AutodocNews;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		96BD24F42FCF675B00339040 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AutodocNews/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Автодок Новости";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AutodocNews.AutodocNews;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		96BD24F52FCF675B00339040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6CPAN57W2J;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		96BD24F62FCF675B00339040 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6CPAN57W2J;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		96BD24DA2FCF675A00339040 /* Build configuration list for PBXProject "AutodocNews" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96BD24F52FCF675B00339040 /* Debug */,
+				96BD24F62FCF675B00339040 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96BD24F22FCF675B00339040 /* Build configuration list for PBXNativeTarget "AutodocNews" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96BD24F32FCF675B00339040 /* Debug */,
+				96BD24F42FCF675B00339040 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 96BD24D72FCF675A00339040 /* Project object */;
+}
